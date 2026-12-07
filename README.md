@@ -1,5 +1,8 @@
 # MPCD Annotation Assistant
 
+**Scope Note:** MPCD-Annotation-Assistant is an interactive reference and RAG chatbot designed to assist human annotators with MPCD annotation guidelines. It does not perform automated syntactic parsing or batch corpus annotation.
+
+
 A AI-assistent research tool to help annotate Middle Persian Corpus according to the Universal Dependencies rules..
 
 The application combines an annotated corpus with syntax and morphology handbooks and allows questions to be answered through retrieval from these materials. 
